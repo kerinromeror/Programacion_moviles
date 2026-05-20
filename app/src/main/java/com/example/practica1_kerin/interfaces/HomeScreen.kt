@@ -16,7 +16,7 @@ fun HomeScreen(navController: NavHostController){
         modifier = Modifier.fillMaxSize().padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        Text("PRACTICA 01")
+        Text("PRACTICA 02")
 
         androidx.compose.material3.Button(onClick = {navController.navigate(Routes.AUDIO)}) {Text("Audio") }
         androidx.compose.material3.Button(onClick = {navController.navigate(Routes.CAMERA)}) {Text("Camara") }
